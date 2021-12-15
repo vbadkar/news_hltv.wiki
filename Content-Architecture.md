@@ -38,5 +38,3 @@ Content Types -
 
 
 
-
-How to manage scores?
