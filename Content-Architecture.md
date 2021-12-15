@@ -6,6 +6,7 @@ Content Types -
 * Galleries
 * Matches
 
+### Content Types
 * Teams
     * Players
     * Country 
