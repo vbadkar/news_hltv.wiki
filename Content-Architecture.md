@@ -6,7 +6,7 @@ Content Types -
 * Galleries
 * Matches
 
-* * Teams
+* Teams
     * Players
     * Country 
     * Average player age
@@ -14,14 +14,14 @@ Content Types -
     * World Ranking
     * Trophies/Events won
 
-* * Events
+* Events
     * Type(online/LAN)
     * Teams(invited teams)
     * Duration of the event/Date
     * Prize
     * Location //If event type is LAN
 
-* * Players
+* Players
     * Name
     * IGN
     * Team
